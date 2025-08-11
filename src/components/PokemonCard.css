@@ -1,0 +1,32 @@
+
+
+.card-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 1rem !important;
+    background-color: rgba(245, 245, 245, 0.425) !important;
+    color:rgb(0, 0, 0) !important; 
+    /* border: solid 1px */
+    text-transform: capitalize;
+}
+
+.card-header h2 {
+    margin: 0 25%;
+}
+
+.cardType {
+    color: white;
+    padding: 0.5rem 1rem;
+    border: solid 1px;  
+    /* background-color: rgba(0, 0, 0, 0.199) !important;   */
+   
+}
+
+.card-footer {
+    margin-top: 1rem;
+    height: 2rem;
+    background-color: rgba(245, 245, 245, 0.342) !important;
+    color:aliceblue !important; 
+    /* border: solid 1px */
+}
